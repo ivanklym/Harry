@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Headland+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+:root {
+    --main-color: #FFFFFF;
+
+}
+
+/*------------------------------------------ header-------------------------------------------------- */
+.header-wrap {
+    /* opacity: 0.87; */
+    height: 150px;
+    gap: 213px;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background: url(../images/Rectangle\ 20.png);
+
+}
+
+.header-menu {
+    gap: 40px;
+
+    a {
+        font-family: "Inter", sans-serif;
+        font-style: normal;
+        font-weight: 300;
+        font-size: 20px;
+        line-height: 100%;
+        color: var(--main-color);
+    }
+}
+.header-items:nth-child(1) a{
+    color: #26C6EA;
+    font-weight: 600;
+}
+.header-btn{
+    gap: 50px;
+    .btn{
+        width:141px;
+        height: 42px;
+        background: #26C6EA;
+        border:none;
+          font-family: "Headland One", serif;
+   font-style: normal;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 100%;
+        color:#0B0E66;
+    }
+}
+.header-lang{
+    gap: 10px;
+    align-items: center;
+    p{
+          font-family: "Hammersmith One", sans-serif;
+   font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+        color: var(--main-color);
+    }
+}
+/*-------------------------------- sec1---------------------------------------------------- */
+.sec1-wrap{
+    height: 740px;
+    position: relative;
+    background: url(../images/Group\ 48\ 1.png);
+    pre{
+        padding-top: 248px;
+        padding-left: 100px;
+        font-family: "Inter", sans-serif;
+    
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 120%;
+        color: var(--main-color);
+    }
+}
+.sec1-btn{
+    margin:0 0 0 100px;
+    width: 260px;
+    height: 80px;
+    border:3px solid #26C7EA;
+    background: #0B0E66;
+    color:#26C7EA;
+          font-family: "Headland One", serif;
+   font-style: regular;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 100%;
+}
+.sec1-social{
+    gap: 15px;
+    position: absolute;
+    bottom: 50px;
+    right: 100px;
+}
